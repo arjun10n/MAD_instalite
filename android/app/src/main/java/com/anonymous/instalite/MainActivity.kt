@@ -1,4 +1,4 @@
-package com.instalite
+package com.anonymous.instalite
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

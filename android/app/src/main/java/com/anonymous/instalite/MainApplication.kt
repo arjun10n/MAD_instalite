@@ -1,4 +1,4 @@
-package com.instalite
+package com.anonymous.instalite
 
 import android.app.Application
 import com.facebook.react.PackageList

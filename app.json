@@ -1,4 +1,7 @@
 {
   "name": "instalite",
-  "displayName": "instalite"
+  "displayName": "instalite",
+  "android": {
+    "package": "com.anonymous.instalite"
+  }
 }
